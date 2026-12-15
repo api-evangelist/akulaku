@@ -72,6 +72,10 @@ Akulaku is a Southeast Asian fintech and e-commerce platform serving Indonesia, 
 
 Everything profiled for Akulaku is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/akulaku/](https://apis.io/providers/akulaku/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Akulaku Open Platform API](https://apis.io/apis/akulaku/akulaku-open-platform-api/) — APIs for merchants and partners to integrate e‑commerce, order, and fulfillment functionality.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
